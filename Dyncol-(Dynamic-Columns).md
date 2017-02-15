@@ -1,5 +1,3 @@
-
-# Dyncol (Dynamic Columns - Inline-block)
 _Author: [Mads Thines](https://github.com/mads-thines)_
 
 #### Purpose:
