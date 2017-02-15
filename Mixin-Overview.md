@@ -9,7 +9,7 @@ Welcome to the **Adapt Mixins** wiki!
 * Clearfix (Needs documentation)
 
 # Coller (Grid system - Inline-block)
-_Author: Mads Thines_
+_Author: [Mads Thines](https://github.com/mads-thines)_
 
 #### How to use
 Include on the parent of the elements where you want to create the grid system. (Everythings optional)
@@ -26,7 +26,7 @@ or
 * **Breakpoints** $large, $medium, $small - The different breakpoints in pixels (Like "768px").
 
 # CollerFloat (Grid system - Float)
-_Author: Mads Thines_
+_Author: [Mads Thines](https://github.com/mads-thines)_
 
 #### How to use
 Include on the parent of the elements where you want to create the grid system. (Everythings optional)
@@ -42,7 +42,7 @@ or
 * **Breakpoints** $large, $medium, $small - The different breakpoints in pixels (Like "768px").
 
 # Dyncol (Dynamic Columns - Inline-block)
-_Author: Mads Thines_
+_Author: [Mads Thines](https://github.com/mads-thines)_
 
 #### Purpose:
 Makes all elements inside of the parent to be in one row.
@@ -59,7 +59,7 @@ or
 * **Selector** The selector's element (Only useful if there's other html tags in the same parent)
 
 # DyncolFloat (Dynamic Columns - Float)
-_Author: Mads Thines_
+_Author: [Mads Thines](https://github.com/mads-thines)_
 
 #### Purpose:
 Makes all elements inside of the parent to be in one row.
@@ -77,7 +77,7 @@ or
 
 
 # Media (Media Queries)
-_Author: Mads Thines_
+_Author: [Mads Thines](https://github.com/mads-thines)_
 
 #### Purpose:
 Creates media queries
