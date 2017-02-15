@@ -1,5 +1,3 @@
-
-# Coller (Grid system - Inline-block)
 _Author: [Mads Thines](https://github.com/mads-thines)_
 
 #### How to use
