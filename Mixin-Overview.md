@@ -1,12 +1,12 @@
 Welcome to the **Adapt Mixins** wiki!
 
-* Clearfix - Clearfix
 * [Coller](#coller-grid-system---inline-block) - Grid system based on inline-blocks (Only works with minified html (which you should use))
 * [CollerFloat](#collerfloat-grid-system---float) - Grid system based on floats
 * [Dyncol](#dyncol-dynamic-columns---inline-block)
 * [DyncolFloat](#dyncolfloat-dynamic-columns---float)
 * [Media](#media-media-queries)
-* Tablefix
+* Tablefix (Needs documentation)
+* Clearfix (Needs documentation)
 
 # Coller (Grid system - Inline-block)
 _Author: Mads Thines_
