@@ -12,7 +12,7 @@ _Author: [Mads Thines](https://github.com/mads-thines)_
 #### How to use
 Include on the parent of the elements where you want to create the grid system. (Everythings optional)
 
-```
+```scss
 @include coller(4, 3, 2, 1, 2%, *, alignement, $large, $medium, $small);
 
 or
@@ -26,7 +26,7 @@ _Author: [Mads Thines](https://github.com/mads-thines)_
 #### How to use
 Include on the parent of the elements where you want to create the grid system. (Everythings optional)
 
-```
+```scss
 @include dyncol;
 
 or
@@ -42,18 +42,21 @@ _Author: [Mads Thines](https://github.com/mads-thines)_
 #### How to use
 Include on the selector where you want the media querie to work.
 
-**With Variables**
+```scss
+/* $medium: 768px;   // Tablet Horizontal (iPad) */
 
-```
-$medium: 768px;   // Tablet Horizontal (iPad)`
-
-// Medium
-$medium-up: "min-width: $medium + 1px";
-$medium-down: "max-width: $medium";`
-
+/* Input */
 body {
-  @include media($medium-up) {
+  @include media($medium up) {
     background: hotpink;
   }
 }
+
+/* Output */
+@media screen and (min-width: 768px) {
+  body {
+    background: hotpink;
+  }
+}
+
 ```
